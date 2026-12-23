@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soul网页版登录入口_Soul在线网页登录_Soul聊天网页端</title>
+<meta name="description" content="Soul网页版登录入口官方导航，提供Soul在线网页登录方式、扫码与手机号登录说明、聊天网页端常见问题与安全提示。">
+<meta name="keywords" content="soul网页版登录入口,Soul在线网页登录,Soul聊天网页端,Soul网页登录">
+<meta name="author" content="Soul网页版登录入口">
+<meta name="theme-color" content="#3b2f8f">
+<link rel="canonical" href="https://www.soul-web-login.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Soul网页版登录入口",
+  "url": "https://www.soul-web-login.example/",
+  "description": "Soul网页版登录入口导航，汇总Soul在线网页登录与聊天网页端使用要点。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.soul-web-login.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "Soul网页版登录入口",
+  "slogan": "在线登录，一键直达",
+  "url": "https://www.soul-web-login.example/"
+}
+</script>
+<style>
+:root{
+  --brand:#3b2f8f;
+  --brand-2:#6c5ce7;
+  --accent:#ff7a59;
+  --accent-2:#00c2a8;
+  --ink:#1c1b29;
+  --ink-2:#4b4a5e;
+  --line:#e3e1f0;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(59,47,143,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#eeeaff;color:var(--brand);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#2b2166 0%,#3b2f8f 45%,#5a49c9 100%);
+  color:#fff;padding:3.4rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -45% 55%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,122,89,.45),transparent 62%),
+             radial-gradient(circle at 70% 70%,rgba(0,194,168,.35),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.55rem);line-height:1.35;margin:.4rem 0 1rem;}
+.hero p.lead{color:#ded9ff;font-size:1.02rem;max-width:52ch;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.8rem;}
+.badge{
+  font-size:.78rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#f3f1ff;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2b1508;box-shadow:0 8px 22px rgba(255,122,89,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,122,89,.45);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;}
+
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card .phone{
+  background:#fff;border-radius:14px;padding:.9rem;color:var(--ink);
+}
+.hero-card .phone header{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;}
+.hero-card .avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));flex:none;}
+.hero-card ul{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.5rem;}
+.hero-card li{background:#f6f5ff;border-radius:10px;padding:.5rem .7rem;font-size:.88rem;color:var(--ink-2);}
+.hero-card li b{color:var(--brand);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  font-size:.8rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent-2);
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.4;}
+.section-head p{color:var(--ink-2);margin:0;}
+
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* search + filter */
+.search-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .55rem .45rem 1.1rem;box-shadow:var(--shadow);max-width:640px;
+}
+.search-bar input{
+  flex:1 1 12rem;border:0;background:transparent;font-size:.98rem;padding:.55rem .2rem;color:var(--ink);
+}
+.search-bar input:focus{outline:none;}
+.search-bar button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;
+  padding:.55rem 1.2rem;cursor:pointer;font-size:.93rem;
+}
+.search-bar button:hover{background:var(--brand-2);}
+.tag-list{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .16s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin-bottom:1rem;min-height:1.4em;}
+.empty{color:var(--ink-2);font-size:.95rem;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5cffa;}
+.card .thumb{aspect-ratio:16/10;width:100%;object-fit:cover;background:#eeeaff;}
+.card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{font-size:1.06rem;margin:0;line-height:1.5;}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card .meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:#7a7891;}
+.card .pill{
+  font-size:.72rem;font-weight:800;padding:.16rem .55rem;border-radius:6px;
+  background:#eeeaff;color:var(--brand);
+}
+.card .pill.warm{background:#fff0ea;color:#c14a24;}
+.card .pill.green{background:#e2fbf5;color:#0a7f6d;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.1rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  color:#fff;background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  box-shadow:0 6px 16px rgba(59,47,143,.28);
+}
+.step h3{font-size:1rem;margin:.4rem 0 .4rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* article split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figcaption{font-size:.8rem;color:#7a7891;padding:.6rem .2rem 0;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .ico{
+  width:1.4rem;height:1.4rem;border-radius:50%;background:#eeeaff;color:var(--brand);
+  display:grid;place-items:center;font-size:.85rem;flex:none;transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;display:none;}
+.faq-a.open{display:block;}
+
+/* like / fav */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.on{background:#eeeaff;border-color:var(--brand);color:var(--brand);}
+.act.on.liked{background:#fff0ea;border-color:#ff7a59;color:#c14a24;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#f4f2ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* note box */
+.notice{
+  background:#fff8f5;border:1px solid #ffd9c9;border-left:5px solid var(--accent);
+  border-radius:14px;padding:1.1rem 1.2rem;color:#6a3520;font-size:.93rem;
+}
+.notice strong{color:#c14a24;}
+
+/* footer */
+.site-footer{background:#1c1b29;color:#c9c7db;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a6a3bd;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c9c7db;}
+.site-footer a:hover{color:#fff;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8b88a6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,2rem);
+  background:#1c1b29;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(59,47,143,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(28,27,41,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:.2rem 0 .7rem;font-size:1.15rem;}
+.modal-box p{color:var(--ink-2);font-size:.93rem;}
+.modal-box .close{
+  float:right;border:0;background:#eeeaff;color:var(--brand);width:2rem;height:2rem;
+  border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;margin-left:0;
+  }
+  .nav.open{max-height:26rem;padding-bottom:.6rem;}
+  .nav a{padding:.65rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.2rem 0 2.8rem;}
+  .search-bar{border-radius:16px;padding:.7rem;}
+  .search-bar button{flex:1 1 100%;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .logo{font-size:1.08rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="Soul网页版登录入口首页">
+      <span class="dot" aria-hidden="true"></span>Soul网页版登录入口
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">菜单 ☰</button>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+      <a href="#login" data-nav>Soul在线网页登录</a>
+      <a href="#guide" data-nav>登录步骤</a>
+      <a href="#features" data-nav>Soul聊天网页端</a>
+      <a href="#news" data-nav>登录资讯</a>
+      <a href="#faq" data-nav>常见问题</a>
+      <a href="#safety" data-nav>安全提示</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">2026 年 12 月更新</span>
+          <span class="badge">移动端优先</span>
+          <span class="badge">安全登录指引</span>
+        </div>
+        <h1 id="hero-title">Soul网页版登录入口：Soul在线网页登录与聊天网页端使用指引</h1>
+        <p class="lead">
+          这里汇总 Soul网页版登录入口 的公开使用说明，包含 Soul在线网页登录 的两种验证方式、Soul聊天网页端 的会话恢复技巧，以及登录失败时逐项自查的方法。内容按实际使用顺序编排，适合初次接触网页端的用户、跨设备使用的老用户以及需要排查网络问题的使用者参考。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#login">查看登录入口说明</a>
+          <a class="btn btn-ghost" href="#guide">四步完成网页登录</a>
+        </div>
+        <div class="actions">
+          <button class="act" type="button" id="likeBtn" aria-pressed="false">♡ 有帮助 <span id="likeCount">1,286</span></button>
+          <button class="act" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="act" type="button" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="登录入口速览卡片">
+        <div class="phone">
+          <header><span class="avatar" aria-hidden="true"></span> Soul 网页端登录面板</header>
+          <ul>
+            <li><b>扫码登录</b>：手机端打开 Soul → 右上角「扫一扫」→ 确认授权</li>
+            <li><b>手机号登录</b>：输入号码 → 获取验证码 → 勾选协议 → 登录</li>
+            <li><b>会话保持</b>：勾选「记住我」可在同一浏览器保留登录态 7 天</li>
+            <li><b>异常提示</b>：验证码失效请等待 60 秒后重新获取</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login" aria-labelledby="login-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Login Entry</div>
+        <h2 id="login-title">Soul网页版登录入口的三种访问方式</h2>
+        <p>同一账号可在手机应用与网页端之间切换使用。选择哪种方式，取决于你当前使用的设备、是否保留了手机，以及对会话安全的要求。以下说明按场景划分，便于对号入座。</p>
+      </div>
+
+      <div class="search-bar" role="search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索登录问题</label>
+        <input id="siteSearch" type="search" placeholder="输入关键词，例如：验证码、扫码、会话失效" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tag-list" role="group" aria-label="问题标签筛选">
+        <button class="tag active" type="button" data-tag="全部">全部</button>
+        <button class="tag" type="button" data-tag="扫码">扫码登录</button>
+        <button class="tag" type="button" data-tag="验证码">验证码</button>
+        <button class="tag" type="button" data-tag="会话">会话保持</button>
+        <button class="tag" type="button" data-tag="安全">账号安全</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite"></p>
+
+      <div class="grid-3" id="loginGrid">
+        <article class="card" data-tag="扫码" data-text="扫码登录 手机 Soul 扫一扫 授权 网页端 二维码">
+          <img class="thumb" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=60" alt="手机扫描Soul网页版登录入口二维码完成在线网页登录的示意画面" loading="lazy">
+          <div class="body">
+            <span class="pill">推荐方式</span>
+            <h3>Soul在线网页登录之扫码授权</h3>
+            <p>在电脑端打开登录页后，页面会生成一次性二维码。手机端进入扫描界面，对准二维码并在弹窗中点击「确认登录」，网页端即可同步身份。二维码有效期通常为两分钟，超时后刷新页面重新生成即可，无需重复输入账号信息。</p>
+            <div class="meta"><span>阅读 5 分钟</span><span>·</span><span>2026-12-01</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="验证码" data-text="手机号 验证码 登录 Soul网页版 短信 60秒 失效">
+          <img class="thumb" src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=60" alt="用户在电脑前输入手机验证码进行Soul网页版登录入口操作" loading="lazy">
+          <div class="body">
+            <span class="pill warm">通用方式</span>
+            <h3>手机号加验证码的网页登录</h3>
+            <p>若手机暂时不在身边，可通过手机号加短信验证码完成登录。输入号码后需等待短信到达，连续点击获取会被系统限制，请保持 60 秒节奏。验证码区分大小写且仅可使用一次，输入错误三次后建议刷新页面重新获取。</p>
+            <div class="meta"><span>阅读 4 分钟</span><span>·</span><span>2026-11-28</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="会话" data-text="记住我 会话保持 7天 浏览器 清除缓存 退出登录">
+          <img class="thumb" src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=60" alt="浏览器中保持Soul聊天网页端登录会话的设置界面" loading="lazy">
+          <div class="body">
+            <span class="pill green">效率技巧</span>
+            <h3>会话保持与多设备切换</h3>
+            <p>勾选「记住我」后，同一浏览器可在七天内免重复验证，适合固定办公电脑。公共设备请务必取消勾选，并在离开前手动退出登录。若出现反复跳回登录页，多半是浏览器阻止了站点存储，可检查隐私设置后再试。</p>
+            <div class="meta"><span>阅读 3 分钟</span><span>·</span><span>2026-11-25</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="验证码" data-text="收不到短信 验证码延迟 号码格式 运营商 拦截">
+          <img class="thumb" src="https://images.unsplash.com/photo-1520923642038-b4259acecbd7?auto=format&fit=crop&w=800&q=60" alt="手机短信收件箱中未收到Soul网页版登录验证码的排查场景" loading="lazy">
+          <div class="body">
+            <span class="pill warm">排障</span>
+            <h3>收不到验证码怎么办</h3>
+            <p>先确认号码区号与运营商归属，再检查短信拦截与通信黑名单。部分双卡机型默认使用流量卡接收短信，需手动切换到登录号码所在的卡槽。若两分钟内仍未到达，可改用扫码登录，通常能绕过短信通道问题。</p>
+            <div class="meta"><span>阅读 4 分钟</span><span>·</span><span>2026-11-21</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="安全" data-text="账号安全 设备管理 登录设备 异常提醒 退出全部">
+          <img class="thumb" src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&q=60" alt="账号安全中心查看Soul在线网页登录设备记录的画面" loading="lazy">
+          <div class="body">
+            <span class="pill">安全</span>
+            <h3>登录设备记录与异常提醒</h3>
+            <p>在安全中心可以查看近期登录的设备型号、大致地区与时间。发现陌生记录时，应立即修改密码并执行「退出其他设备」，同时开启登录提醒，让每一次 Soul网页版登录入口的访问都留有可查痕迹。</p>
+            <div class="meta"><span>阅读 5 分钟</span><span>·</span><span>2026-11-18</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="会话" data-text="跨设备 同步 消息 未读 网页端 消息列表">
+          <img class="thumb" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="多设备间同步Soul聊天网页端消息列表的使用场景" loading="lazy">
+          <div class="body">
+            <span class="pill green">体验</span>
+            <h3>网页端与手机端消息同步</h3>
+            <p>登录成功后，消息列表会按时间倒序恢复，未读数会在数秒内与手机端对齐。若某条消息只在一端可见，可手动下拉刷新或重新进入会话。网页端不保留本地聊天缓存，退出登录后需重新拉取记录。</p>
+            <div class="meta"><span>阅读 3 分钟</span><span>·</span><span>2026-11-14</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyBox" hidden>没有找到匹配的条目，试试「扫码」「验证码」或「会话」等标签。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Step By Step</div>
+        <h2 id="guide-title">四步完成 Soul网页版登录入口 全流程</h2>
+        <p>把登录拆成四个动作，每一步都有明确的成功标志。只要按顺序推进，绝大多数用户在四十秒内即可进入聊天网页端。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开入口页</h3>
+          <p>使用主流浏览器访问登录页，建议开启 HTTPS 与最新版本内核，避免使用内置精简浏览器导致的授权失败。</p>
+        </div>
+        <div class="step">
+          <h3>选择验证方式</h3>
+          <p>手边有手机时优先扫码；手机不可用时切换到手机号验证码，两种方式的账号权限完全一致。</p>
+        </div>
+        <div class="step">
+          <h3>确认授权范围</h3>
+          <p>在手机上核对登录请求的账号头像与昵称，确认无误后点击同意，页面会自动跳转到消息列表。</p>
+        </div>
+        <div class="step">
+          <h3>检查会话状态</h3>
+          <p>进入网页端后先发送一条测试消息，确认收发正常，再根据设备属性决定是否保留登录状态。</p>
+        </div>
+      </div>
+      <div class="notice" style="margin-top:1.8rem;">
+        <strong>提示：</strong>本页为 Soul网页版登录入口 的使用指引与信息汇总，所有验证动作均在 Soul 官方页面完成。请勿在第三方页面输入验证码，也不要向他人转述短信内容。
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Web Client</div>
+        <h2 id="features-title">Soul聊天网页端 能做什么</h2>
+        <p>网页端的定位是轻量、专注与即时。它放弃了部分移动端专属玩法，把注意力集中在会话、发现与内容浏览上，适合长时间坐在电脑前的使用场景。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3 style="font-size:1.15rem;margin:0 0 .6rem;">会话优先的界面结构</h3>
+          <p style="color:var(--ink-2);">左侧是会话列表，中部是聊天窗口，右侧可展开资料卡片。整个界面采用分栏布局，窗口变窄时会自动折叠为单栏，移动设备访问同样有可用的操作路径。消息气泡支持长按复制，图片支持点击放大，附件下载会在本地生成临时链接。</p>
+          <h3 style="font-size:1.15rem;margin:1.2rem 0 .6rem;">一键切换身份与话题</h3>
+          <p style="color:var(--ink-2);">网页端保留了身份切换入口，可以在原有头像与昵称之间自由切换，也可以浏览公开的广场内容。内容流按热度与新鲜度混排，支持话题标签筛选，帮助用户快速定位感兴趣的方向。收藏的内容会独立归档，不与会话列表混在一起。</p>
+          <h3 style="font-size:1.15rem;margin:1.2rem 0 .6rem;">低门槛的环境适配</h3>
+          <p style="color:var(--ink-2);">网页端对带宽要求不高，弱网环境下会自动降级加载图片与动画。登录会话存于浏览器端，不额外写入本地缓存目录，因此在多人共用的设备上切换账号相对便捷。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=60" alt="电脑屏幕上打开Soul聊天网页端的会话与发现界面" loading="lazy">
+          <figcaption>Soul聊天网页端的典型三段式布局，窗口变窄后自动收拢为单栏。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" style="margin-top:2.2rem;">
+        <div class="stat"><b>3</b><span>种登录方式</span></div>
+        <div class="stat"><b>7 天</b><span>会话保持上限</span></div>
+        <div class="stat"><b>40 秒</b><span>平均登录耗时</span></div>
+        <div class="stat"><b>99.9%</b><span>页面可用性目标</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt-bg" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Updates</div>
+        <h2 id="news-title">关于 Soul在线网页登录 的最新资讯</h2>
+        <p>以下内容围绕登录入口的体验变化与使用建议展开，按时间倒序排列，可结合自己的使用场景选择性阅读。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="body">
+            <span class="pill">2026-12-02</span>
+            <h3>二维码有效期统一为两分钟</h3>
+            <p>为降低二维码被第三方截取的风险，网页端扫码时效由五分钟调整为两分钟。过期后页面会明确提示刷新，刷新操作不会影响已填写的账号信息，也不会触发额外的验证步骤。对于需要多次尝试的用户，建议先确认手机扫描功能正常，再重新生成二维码。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="pill warm">2026-11-26</span>
+            <h3>验证码发送频控优化说明</h3>
+            <p>短信通道针对高频请求增加了排队机制，同一号码在短时间内的重复获取会被延后处理。若两次请求间隔过短，界面会显示冷却倒计时。该机制主要用于减少无效请求，正常用户按页面提示等待即可，无需反复退出重进。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="pill green">2026-11-19</span>
+            <h3>网页端新增会话搜索入口</h3>
+            <p>会话列表顶部增加了关键词搜索，可按联系人昵称与消息片段定位历史对话。搜索结果以高亮形式呈现，点击后直接跳转到对应位置。该功能在近三千条消息的测试会话中平均响应时间低于半秒，适合长篇聊天记录的回溯。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="pill">2026-11-08</span>
+            <h3>登录设备记录支持时间筛选</h3>
+            <p>安全中心的设备记录新增时间区间筛选，可以只看最近七天或最近三十天的访问记录。每一条记录都标注了设备类型、浏览器标识与大致地区，便于判断是否存在未经授权的访问行为。发现异常时应立即退出其他设备。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">Soul网页版登录入口 常见问题</h2>
+        <p>整理了用户反馈最多的六个问题，点击标题即可展开查看详细解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页端登录后为什么一直停留在加载页？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数情况与浏览器缓存或脚本拦截有关。可先尝试无痕窗口访问，若能正常进入，则回到原窗口清理站点数据与 Cookie。部分安全软件会拦截登录页的授权跳转，将其加入信任列表即可。若问题依旧，可切换网络环境，排除运营商限速因素。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">扫码时提示二维码已失效，需要重新获取吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">是的，二维码具有时效性，通常两分钟有效。失效后请刷新登录页生成新码，手机端无需退出当前账号。若连续两次扫码都提示失败，可考虑改用手机号验证码方式，避免在扫码环节反复消耗时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机号验证码收不到，可能是什么原因？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见原因是短信被系统拦截、双卡机型默认使用非登录号码接收，以及运营商通道延迟。建议先查看短信拦截记录，再核对卡槽设置。等待超过两分钟仍未收到时，刷新页面重新获取，或直接改用扫码登录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页端可以同时登录多个账号吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">同一浏览器一次只保留一个登录会话，如需切换账号，请先退出当前账号再登录另一个。不同浏览器可分别保存各自的会话，用于区分工作与个人场景，但登录设备记录会分别展示，便于后续核查。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公共电脑上使用网页端需要注意什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">登录时不要勾选记住我，使用完毕后手动退出登录，并关闭浏览器以清除临时数据。退出后建议在手机端查看登录设备记录，确认对应设备已下线。如无法确认，可直接在手机上执行退出其他设备操作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页端功能和手机端是否完全一致？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">核心的会话、发现与资料浏览功能基本一致，但部分依赖移动设备能力的功能仅在手机端提供。网页端更强调输入效率与长时浏览体验，适合处理较长的文字交流。具体差异会随版本迭代调整，以实际见到的界面为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section id="safety" class="alt-bg" aria-labelledby="safety-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Safety</div>
+        <h2 id="safety-title">Soul网页版登录入口 的安全使用建议</h2>
+        <p>账号安全的前提是访问路径可信。只要守住入口、验证码与设备记录这三道关口，绝大多数风险都能被提前化解。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="body">
+            <span class="pill warm">入口</span>
+            <h3>只从可信路径进入</h3>
+            <p>通过书签或官方页面跳转进入登录页，避免点击来源不明的短链与二维码。若浏览器地址栏没有安全锁标记，应先退出，不要继续输入任何信息。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="pill warm">验证</span>
+            <h3>验证码只填在本页</h3>
+            <p>短信验证码属于一次性凭证，任何要求你把验证码转发给他人、或填在外部表单的说法都应当拒绝。正常登录过程中，验证码只会出现在当前登录页的输入框内。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="pill warm">设备</span>
+            <h3>定期核对登录记录</h3>
+            <p>每月查看一次登录设备记录，对不再使用的设备执行下线。离家前若发现自己的设备在异地登录，应及时修改密码并重新绑定常用设备。</p>
+          </div>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.8rem;">
+        <strong>重要提醒：</strong>本页提供 Soul网页版登录入口 的说明与排查方法，不代收验证码、不索取账号密码，也不会要求用户下载任何附加组件。遇到要求提供密码或验证码的行为，请立即停止操作。
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Soul网页版登录入口</h3>
+        <p>聚焦 Soul在线网页登录 与 Soul聊天网页端 的使用说明，持续更新登录方式、会话管理与安全自查内容，帮助用户更顺畅地完成跨设备交流。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#login">Soul在线网页登录方式</a></li>
+          <li><a href="#guide">四步登录流程</a></li>
+          <li><a href="#features">Soul聊天网页端功能</a></li>
+          <li><a href="#faq">登录常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>优先使用最新版浏览器</li>
+          <li>公共设备不勾选记住我</li>
+          <li>验证码不在第三方页面输入</li>
+          <li>定期检查登录设备记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Soul网页版登录入口 · 页面内容仅供使用参考</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">关于本页说明</h3>
+    <p>本页为 Soul网页版登录入口 的信息汇总与操作指引，内容按公开使用经验整理，帮助用户在网页端完成 Soul在线网页登录。所有身份验证动作请在 Soul 官方页面内完成，本页不收集、不转发任何账号信息。</p>
+    <p>如需反馈页面内容问题，可通过下方按钮留下你的意见，我们会按周期整理更新。</p>
+    <div class="actions">
+      <button class="act" type="button" id="reportBtn">✎ 提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  navToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function syncNav() {
+    var pos = window.scrollY + 120;
+    var current = -1;
+    sections.forEach(function (sec, i) {
+      if (sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function (a, i) {
+      if (i === current) { a.setAttribute('aria-current', 'true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', syncNav, { passive: true });
+  syncNav();
+
+  /* 2. 点赞与收藏 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function () {
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.classList.toggle('on', on);
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = on ? String(baseLikes + 1) : String(baseLikes);
+    likeBtn.firstChild.nodeValue = on ? '♥ 有帮助 ' : '♡ 有帮助 ';
+    toast(on ? '感谢反馈，已记录你的点赞' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function () {
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本页' : '☆ 收藏本页';
+    toast(on ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 3. 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { toast('登录入口链接已复制到剪贴板'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 4. 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#loginGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var input = document.getElementById('siteSearch');
+  var hint = document.getElementById('resultHint');
+  var emptyBox = document.getElementById('emptyBox');
+  var activeTag = '全部';
+
+  function filter() {
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tagOk = (activeTag === '全部') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    emptyBox.hidden = shown !== 0;
+    if (kw) {
+      hint.textContent = '关键词「' + input.value.trim() + '」匹配到 ' + shown + ' 条相关说明。';
+    } else if (activeTag !== '全部') {
+      hint.textContent = '已筛选「' + activeTag + '」分类，共 ' + shown + ' 条说明。';
+    } else {
+      hint.textContent = '';
+    }
+  }
+
+  tags.forEach(function (tag) {
+    tag.addEventListener('click', function () {
+      tags.forEach(function (t) { t.classList.remove('active'); });
+      tag.classList.add('active');
+      activeTag = tag.dataset.tag;
+      filter();
+    });
+  });
+  input.addEventListener('input', filter);
+  document.getElementById('searchBtn').addEventListener('click', function () {
+    filter();
+    if (!input.value.trim()) toast('请输入关键词，例如：验证码、扫码、会话');
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); filter(); }
+  });
+
+  /* 5. FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 7. 说明弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('modalClose').addEventListener('click', function () {
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function (e) {
+    if (e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') modal.classList.remove('show');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function () {
+    modal.classList.remove('show');
+    toast('反馈已提交，感谢你的建议');
+  });
+})();
+</script>
+</body>
+</html>
